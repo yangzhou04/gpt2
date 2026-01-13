@@ -1,0 +1,6 @@
+dataclasses
+torch
+transformers
+matplotlib
+numpy==1.26.4
+tiktoken
